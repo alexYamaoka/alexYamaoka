@@ -40,7 +40,7 @@ A Java service publishes log events to Kafka, and a Python worker batches them i
 
 `Java` `Spring Boot` `Kafka` `Python` `OpenSearch` `Docker`
 
-[See the code](https://github.com/alexYamaoka/log_stream_pipeline)
+[Read the write-up](https://github.com/alexYamaoka/log_stream_pipeline)
 
 <br clear="both">
 
