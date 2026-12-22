@@ -6,7 +6,7 @@ I'm a Software Engineer II in San Jose, CA. I work on fraud prevention and ident
 
 Outside work, I build things to learn how systems behave: how a backup proves it's good, how a pipeline recovers from a crash, and what breaks under load.
 
-**[Visit site](https://alexyamaoka.github.io/about_me/)** · [About me](https://alexyamaoka.github.io/about_me/#about)
+**[Visit site](https://alexyamaoka.github.io/about_me/)**
 
 ## Working on now
 
