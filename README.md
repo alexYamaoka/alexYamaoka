@@ -26,7 +26,7 @@ Looks after 4,200+ photos of my dog, Alice. It copies each photo from the camera
 
 `Python` `FastAPI` `SQLite` `React` `TypeScript` `Swift`
 
-[Read the write-up](https://github.com/alexYamaoka/photo-backup-sync-catalog) · [How I'd scale it to 10 million users](https://github.com/alexYamaoka/photo-backup-sync-catalog/blob/main/docs/scaling.md)
+[Read the write-up](https://github.com/alexYamaoka/photo-backup-sync-catalog)
 
 <br clear="both">
 
