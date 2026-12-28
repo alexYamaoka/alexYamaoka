@@ -22,7 +22,7 @@ The design is done and the build is next: FastAPI and Postgres for the service, 
 
 **Photo backup, sync and catalog**
 
-Looks after 4,200+ photos of my dog, Alice. It copies each photo from the camera card to two drives and checks every copy with SHA-256. It only calls a card safe to erase after a full check.
+Looks after 7,700+ photos of my dog, Alice. It copies each photo from the camera card to two drives and checks every copy with SHA-256. It also tests the backups on a schedule, with practice restores and a weekly check for damaged files, so I'm not hoping they work when I need them.
 
 `Python` `FastAPI` `SQLite` `React` `TypeScript` `Swift`
 
